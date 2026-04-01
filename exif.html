@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Métadonnées EXIF - Photographie Numérique | SNT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Historique</a>
+        <a href="capteurs.html">Capteurs</a>
+        <a href="traitement.html">Traitement</a>
+        <a href="exif.html" class="active">EXIF</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Les Métadonnées EXIF</h1>
+        <p>Les données cachées derrière chaque photo : paramètres de prise de vue, localisation, et enjeux de confidentialité.</p>
+    </header>
+
+    <main>
+
+        <img src="https://picsum.photos/seed/metadataphoto/900/380.jpg" alt="Illustration des métadonnées dans une photo numérique" class="img-center fade-in">
+
+        <p class="source fade-in">📖 Source : <a href="https://pixees.fr/informatiquelycee/n_site/snt_photo.html" target="_blank">pixees.fr - SNT Photographie numérique</a></p>
+
+        <!-- Section 1 : Qu'est-ce que EXIF -->
+        <section class="fade-in fade-in-delay-1">
+            <h2>Qu'est-ce que les métadonnées EXIF ?</h2>
+            <p>EXIF signifie <strong>Exchangeable Image File Format</strong>. Ce sont des métadonnées embarquées automatiquement dans les fichiers JPEG et TIFF par l'appareil photo. Elles enregistrent de nombreuses informations sur la prise de vue.</p>
+
+            <h3>Ce que contiennent les données EXIF :</h3>
+            <ul>
+                <li><span><strong>Appareil photo</strong> — Marque, modèle, firmware</span></li>
+                <li><span><strong>Paramètres de prise de vue</strong> — Ouverture (f/), vitesse d'obturation, ISO, distance focale</span></li>
+                <li><span><strong>Date et heure</strong> — Moment précis de la capture</span></li>
+                <li><span><strong>Localisation GPS</strong> — Coordonnées latitude/longitude (si le GPS est activé)</span></li>
+                <li><span><strong>Logiciel</strong> — Logiciel de traitement utilisé (Photoshop, Lightroom…)</span></li>
+                <li><span><strong>Orientation</strong> — Sens de rotation de l'appareil lors de la prise de vue</span></li>
+                <li><span><strong>Miniature</strong> — Une petite version de l'image intégrée dans le fichier</span></li>
+                <li><span><strong>Balance des blancs</strong> — Mode de balance des blancs utilisé</span></li>
+            </ul>
+        </section>
+
+        <!-- Section 2 : Tableau des champs EXIF -->
+        <section class="fade-in fade-in-delay-2">
+            <h2>Champs EXIF les plus courants</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Champ EXIF</th>
+                            <th>Description</th>
+                            <th>Exemple de valeur</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Make</td>
+                            <td>Marque de l'appareil</td>
+                            <td>Canon, Apple, Samsung</td>
+                        </tr>
+                        <tr>
+                            <td>Model</td>
+                            <td>Modèle de l'appareil</td>
+                            <td>iPhone 15 Pro, EOS R6</td>
+                        </tr>
+                        <tr>
+                            <td>DateTimeOriginal</td>
+                            <td>Date et heure de la prise de vue</td>
+                            <td>2025:03:28 14:32:05</td>
+                        </tr>
+                        <tr>
+                            <td>ExposureTime</td>
+                            <td>Vitesse d'obturation</td>
+                            <td>1/250s</td>
+                        </tr>
+                        <tr>
+                            <td>FNumber</td>
+                            <td>Ouverture du diaphragme</td>
+                            <td>f/2.8</td>
+                        </tr>
+                        <tr>
+                            <td>ISO</td>
+                            <td>Sensibilité du capteur</td>
+                            <td>400</td>
+                        </tr>
+                        <tr>
+                            <td>FocalLength</td>
+                            <td>Distance focale</td>
+                            <td>50mm</td>
+                        </tr>
+                        <tr>
+                            <td>GPSLatitude</td>
+                            <td>Latitude GPS</td>
+                            <td>48.8566° N</td>
+                        </tr>
+                        <tr>
+                            <td>GPSLongitude</td>
+                            <td>Longitude GPS</td>
+                            <td>2.3522° E</td>
+                        </tr>
+                        <tr>
+                            <td>Software</td>
+                            <td>Logiciel de traitement</td>
+                            <td>Adobe Photoshop 25.0</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="source">📚 Source : <a href="https://fr.wikipedia.org/wiki/EXIF" target="_blank">Wikipédia — EXIF</a></p>
+        </section>
+
+        <!-- Section 3 : Comment consulter -->
+        <section class="fade-in fade-in-delay-3">
+            <h2>Comment consulter les métadonnées EXIF ?</h2>
+            <p>Il existe plusieurs méthodes pour accéder aux données EXIF d'une photo :</p>
+            <ol>
+                <li><span><strong>Sur Windows</strong> — Clic droit sur l'image → Propriétés → onglet Détails.</span></li>
+                <li><span><strong>Sur macOS</strong> — Ouvrir l'image avec Aperçu → Outils → Afficher l'inspecteur → onglet Exif.</span></li>
+                <li><span><strong>En ligne</strong> — Sites comme <a href="https://exifdata.com/" target="_blank">exifdata.com</a> ou <a href="https://jimpl.com/" target="_blank">jimpl.com</a> (glisser-déposer l'image).</span></li>
+                <li><span><strong>Avec un logiciel</strong> — Photoshop, Lightroom, GIMP affichent les métadonnées dans un panneau dédié.</span></li>
+                <li><span><strong>En ligne de commande</strong> — Utiliser l'outil <code>exiftool</code> sous Linux/macOS.</span></li>
+            </ol>
+        </section>
+
+        <!-- Section 4 : Confidentialité -->
+        <section class="fade-in fade-in-delay-4">
+            <h2>Enjeux de confidentialité</h2>
+            <p>Les métadonnées EXIF peuvent poser des problèmes de vie privée sérieux :</p>
+            <ul>
+                <li><span><strong>Géolocalisation</strong> — Les coordonnées GPS révèlent exactement où une photo a été prise. En publiant une photo de chez soi, on partage son adresse.</span></li>
+                <li><span><strong>Identification de l'appareil</strong> — La marque et le modèle peuvent servir à vous identifier.</span></li>
+                <li><span><strong>Habitudes de vie</strong> — Les dates et heures révèlent vos routines quotidiennes.</span></li>
+                <li><span><strong>Suppression possible</strong> — On peut supprimer les EXIF avec des outils en ligne, des logiciels ou les options de confidentialité des réseaux sociaux.</span></li>
+                <li><span><strong>Réseaux sociaux</strong> — Facebook, Instagram et Twitter suppriment généralement les EXIF lors de l'upload, mais pas toujours les GPS.</span></li>
+            </ul>
+
+            <p class="source">🔒 Source : <a href="https://www.cnil.fr/fr/metadata-de-vos-photos-attention-aux-informations-cachees" target="_blank">CNIL — Les métadonnées de vos photos</a></p>
+
+            <!-- Lien image -->
+            <a href="https://www.cnil.fr/fr/metadata-de-vos-photos-attention-aux-informations-cachees" target="_blank" class="img-link">
+                <img src="https://picsum.photos/seed/privacycnil/500/200.jpg" alt="Lien vers l'article de la CNIL sur les métadonnées" width="500">
+            </a>
+
+            <!-- Vidéo -->
+            <div class="video-wrapper">
+                <p><strong>📖 Vidéo : Comprendre les données EXIF</strong></p>
+                <iframe src="https://www.youtube.com/embed/Ck5IEmYCFdI" title="Les métadonnées EXIF expliquées" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <p class="source">🎬 Vidéo éducative — Remplacer l'ID de la vidéo si nécessaire</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Historique</a>
+            <a href="capteurs.html">Capteurs</a>
+            <a href="traitement.html">Traitement</a>
+            <a href="exif.html">EXIF</a>
+        </div>
+        <p>© 2025 SOUISSI YOUSSEF — SNT — Photographie Numérique</p>
+        <p>Ressource : <a href="https://pixees.fr/informatiquelycee/n_site/snt_photo.html" target="_blank">pixees.fr</a></p>
+    </footer>
+
+</body>
+</html>

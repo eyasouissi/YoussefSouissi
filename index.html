@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photographie Numérique — SNT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">📷 Photo<span>SNT</span></a>
+  <ul>
+    <li><a href="index.html" class="active">Accueil</a></li>
+    <li><a href="historique.html">Historique</a></li>
+    <li><a href="capteur.html">Images & Capteur</a></li>
+    <li><a href="metadonnees.html">Métadonnées</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <span class="hero-label">SNT · Seconde · 2025–2026</span>
+  <h1>La <em>Photographie</em> Numérique</h1>
+  <p>Du capteur aux métadonnées, explorez comment une simple pression sur un bouton crée des millions de données.</p>
+  <div class="btn-group">
+    <a href="historique.html" class="btn btn-primary">Découvrir →</a>
+    <a href="https://pixees.fr/informatiquelycee/n_site/snt_photo.html" target="_blank" class="btn btn-outline">Ressource officielle ↗</a>
+  </div>
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1200&q=80" alt="Appareil photo numérique" />
+  </div>
+</div>
+
+<!-- CARDS -->
+<section>
+  <div class="section-label">4 grandes thématiques</div>
+  <h2>Ce que vous allez apprendre</h2>
+  <div class="divider"></div>
+
+  <div class="cards">
+    <a href="historique.html" class="card fade-in">
+      <span class="card-icon">🕰️</span>
+      <h3>Historique</h3>
+      <p>Des premières expériences photographiques aux appareils numériques modernes.</p>
+    </a>
+    <a href="capteur.html" class="card fade-in">
+      <span class="card-icon">🔬</span>
+      <h3>Images & Capteur</h3>
+      <p>Comment un capteur CCD ou CMOS transforme la lumière en données numériques.</p>
+    </a>
+    <a href="capteur.html#traitement" class="card fade-in">
+      <span class="card-icon">🖥️</span>
+      <h3>Traitement d'image</h3>
+      <p>Pixels, résolution, compression JPEG et traitement algorithmique des images.</p>
+    </a>
+    <a href="metadonnees.html" class="card fade-in">
+      <span class="card-icon">🗂️</span>
+      <h3>Métadonnées EXIF</h3>
+      <p>Les données invisibles cachées dans chaque photo : GPS, heure, appareil, réglages.</p>
+    </a>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section>
+  <div class="grid-2 fade-in">
+    <div>
+      <div class="section-label">Pourquoi ce sujet ?</div>
+      <h2>La photo numérique au cœur du numérique</h2>
+      <p>Chaque jour, <strong style="color:var(--green-light)">1,8 milliard de photos</strong> sont partagées sur Internet. Comprendre ce qui se passe entre la pression du déclencheur et l'image finale, c'est comprendre le numérique.</p>
+      <ul>
+        <li>Fichiers binaires et encodage de la couleur</li>
+        <li>Compression avec et sans perte</li>
+        <li>Vie privée et données géographiques</li>
+        <li>Intelligence artificielle appliquée aux photos</li>
+      </ul>
+      <a href="https://pixees.fr/informatiquelycee/n_site/snt_photo.html" target="_blank" class="btn btn-primary" style="margin-top:1rem">Ressource PixeeS ↗</a>
+    </div>
+    <div>
+      <a href="capteur.html" class="img-link">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80" alt="Capteur photo" />
+      </a>
+      <p class="source">Source : Unsplash — capteur d'un appareil reflex</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Mini-site réalisé par <strong>SOUISSI YOUSSEF</strong> · SNT Lycée · 2025 ·
+    <a href="https://pixees.fr/informatiquelycee/n_site/snt_photo.html" target="_blank">Source : PixeeS</a>
+  </p>
+</footer>
+
+<script>
+  // Scroll animation
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Images & Capteur — SNT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">📷 Photo<span>SNT</span></a>
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="historique.html">Historique</a></li>
+    <li><a href="capteur.html" class="active">Images & Capteur</a></li>
+    <li><a href="metadonnees.html">Métadonnées</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <span class="hero-label">Chapitre 2 & 3</span>
+  <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,4rem);color:var(--off-white);margin-top:0.75rem;">Images, Capteur<br><em style="color:var(--green-light);font-style:normal;">& Traitement</em></h1>
+  <p style="color:var(--gray);max-width:520px;margin:1rem auto 0;">Comment la lumière devient pixel, et comment l'image est traitée par le processeur.</p>
+  <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?w=1200&q=80" alt="Capteur photo numérique" />
+</div>
+
+<!-- SECTION 1 — PIXEL & IMAGE -->
+<section>
+  <div class="section-label">Les bases</div>
+  <h2>Qu'est-ce qu'une image numérique ?</h2>
+  <div class="divider"></div>
+
+  <div class="grid-2">
+    <div class="fade-in">
+      <p>Une image numérique est une <strong style="color:var(--green-pale)">grille de pixels</strong> (picture elements). Chaque pixel stocke une couleur codée en <strong style="color:var(--green-pale)">3 valeurs RVB</strong> (Rouge, Vert, Bleu) de 0 à 255.</p>
+      <div class="highlight">
+        Un pixel rouge pur = <strong>R:255, V:0, B:0</strong><br>
+        Un pixel blanc = <strong>R:255, V:255, B:255</strong><br>
+        Un pixel noir = <strong>R:0, V:0, B:0</strong>
+      </div>
+      <h3>Résolution et poids</h3>
+      <ul>
+        <li><strong>Résolution</strong> : nombre de pixels (ex : 4000×3000 = 12 mégapixels)</li>
+        <li><strong>Poids non compressé</strong> : 12 MP × 3 octets = 36 Mo</li>
+        <li><strong>JPEG</strong> compresse jusqu'à 10× avec perte légère</li>
+        <li><strong>RAW</strong> : format professionnel sans compression</li>
+      </ul>
+    </div>
+    <div class="fade-in">
+      <a href="https://fr.wikipedia.org/wiki/Pixel" target="_blank" class="img-link">
+        <img src="https://images.unsplash.com/photo-1507668077129-56e32842fceb?w=700&q=80" alt="Pixel et résolution - cliquer pour Wikipedia" />
+      </a>
+      <p style="text-align:center;font-size:0.82rem;color:var(--green-pale);">↑ En savoir plus sur le pixel</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2 — CAPTEUR -->
+<section class="fade-in">
+  <div class="section-label">Technologie</div>
+  <h2>Le capteur photographique</h2>
+  <div class="divider"></div>
+
+  <p>Le capteur est le cœur de l'appareil numérique. Il convertit les photons (lumière) en signal électrique, puis en valeur numérique.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Fonctionnement</th>
+        <th>Usage typique</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>CCD</strong></td>
+        <td>Charge Coupled Device — lecture séquentielle, haute qualité</td>
+        <td>Appareils pros, astronomie</td>
+      </tr>
+      <tr>
+        <td><strong>CMOS</strong></td>
+        <td>Complementary Metal Oxide Semi. — lecture rapide, faible conso</td>
+        <td>Smartphones, reflex, vidéo</td>
+      </tr>
+      <tr>
+        <td><strong>BSI-CMOS</strong></td>
+        <td>Capteur rétroéclairé — meilleure sensibilité en basse lumière</td>
+        <td>Smartphones haut de gamme</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="source">Source : pixees.fr — SNT Photographie numérique</p>
+
+  <div class="cards" style="margin-top:2rem;">
+    <div class="card fade-in">
+      <span class="card-icon">🌈</span>
+      <h3>Filtre de Bayer</h3>
+      <p>Chaque pixel ne capte qu'une couleur (R, V ou B). L'algorithme de démosaïquage reconstitue la couleur complète.</p>
+    </div>
+    <div class="card fade-in">
+      <span class="card-icon">⚡</span>
+      <h3>ISO / Sensibilité</h3>
+      <p>L'ISO amplifie le signal électrique. Un ISO élevé permet de photographier dans le noir mais crée du bruit numérique.</p>
+    </div>
+    <div class="card fade-in">
+      <span class="card-icon">🔭</span>
+      <h3>Taille du capteur</h3>
+      <p>Plus le capteur est grand, plus il capture de lumière. Plein format (35mm) > APS-C > Micro 4/3 > smartphone.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3 — TRAITEMENT -->
+<section id="traitement" class="fade-in">
+  <div class="section-label">Chapitre 3</div>
+  <h2>Traitement d'image</h2>
+  <div class="divider"></div>
+
+  <div class="grid-2">
+    <div>
+      <p>Après la capture, le processeur d'image (ISP) applique de nombreuses corrections automatiques :</p>
+      <ol>
+        <li>Démosaïquage (filtre de Bayer)</li>
+        <li>Correction de la balance des blancs</li>
+        <li>Réduction du bruit numérique</li>
+        <li>Correction gamma et contraste</li>
+        <li>Netteté et détails</li>
+        <li>Compression (JPEG, HEIF…)</li>
+      </ol>
+      <div class="highlight">
+        Les smartphones modernes utilisent de l'<strong>IA</strong> pour le traitement : reconnaissance de scène, HDR computationnel, mode nuit, super résolution…
+      </div>
+      <h3>Liens utiles</h3>
+      <ul>
+        <li><a href="https://pixees.fr/informatiquelycee/n_site/snt_photo.html" target="_blank" style="color:var(--green-light)">PixeeS — Cours officiel SNT</a></li>
+        <li><a href="https://www.w3schools.com/css/" target="_blank" style="color:var(--green-light)">W3Schools — CSS Reference</a></li>
+        <li><a href="https://fr.wikipedia.org/wiki/Traitement_d%27image" target="_blank" style="color:var(--green-light)">Wikipedia — Traitement d'image</a></li>
+      </ul>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?w=700&q=80"
+           alt="Traitement informatique"
+           style="width:100%;border-radius:14px;border:1px solid rgba(77,206,130,0.2);box-shadow:0 12px 40px rgba(0,0,0,0.4);" />
+      <p class="source">Source : Unsplash — traitement numérique</p>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="fade-in">
+  <div class="section-label">Vidéo</div>
+  <h2>Comment fonctionne un capteur ?</h2>
+  <div class="divider"></div>
+  <div class="video-wrap">
+    <iframe src="https://www.youtube.com/embed/MytCfECfqWc" title="Fonctionnement capteur photo" allowfullscreen></iframe>
+  </div>
+  <p class="source">Source : YouTube — explication du capteur CMOS</p>
+</section>
+
+<footer>
+  <p>Mini-site réalisé par <strong>SOUISSI YOUSSEF</strong> · SNT Lycée · 2025 ·
+    <a href="historique.html">← Historique</a> |
+    <a href="metadonnees.html">Suivant : Métadonnées →</a>
+  </p>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Métadonnées EXIF — SNT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">📷 Photo<span>SNT</span></a>
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="historique.html">Historique</a></li>
+    <li><a href="capteur.html">Images & Capteur</a></li>
+    <li><a href="metadonnees.html" class="active">Métadonnées</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <span class="hero-label">Chapitre 4</span>
+  <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,4rem);color:var(--off-white);margin-top:0.75rem;">Métadonnées<br><em style="color:var(--green-light);font-style:normal;">EXIF</em></h1>
+  <p style="color:var(--gray);max-width:520px;margin:1rem auto 0;">Les données invisibles qui se cachent derrière chaque photo et ce qu'elles révèlent sur vous.</p>
+  <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=1200&q=80" alt="Métadonnées numériques" />
+</div>
+
+<!-- DÉFINITION -->
+<section>
+  <div class="section-label">Définition</div>
+  <h2>Qu'est-ce que les métadonnées EXIF ?</h2>
+  <div class="divider"></div>
+
+  <div class="grid-2">
+    <div class="fade-in">
+      <p><strong style="color:var(--green-pale)">EXIF</strong> signifie <em>Exchangeable Image File Format</em>. Ce sont des données automatiquement enregistrées dans chaque photo numérique.</p>
+      <p>Elles contiennent des informations sur :</p>
+      <ul>
+        <li>L'appareil utilisé (marque, modèle)</li>
+        <li>Les réglages techniques (ISO, ouverture, vitesse)</li>
+        <li>La date et l'heure exactes</li>
+        <li>Les coordonnées GPS (si activées)</li>
+        <li>Le logiciel de traitement</li>
+        <li>L'orientation de l'image</li>
+      </ul>
+      <div class="highlight">
+        ⚠️ <strong>Vie privée :</strong> en partageant une photo avec ses données EXIF, vous révélez potentiellement votre localisation exacte ! Les réseaux sociaux comme Instagram effacent ces données automatiquement.
+      </div>
+    </div>
+    <div class="fade-in">
+      <a href="https://fr.wikipedia.org/wiki/Exchangeable_image_file_format" target="_blank" class="img-link">
+        <img src="https://images.unsplash.com/photo-1510511233900-1982d92bd835?w=700&q=80" alt="Données cachées dans une photo - cliquer pour Wikipedia EXIF" />
+      </a>
+      <p style="text-align:center;font-size:0.82rem;color:var(--green-pale);">↑ En savoir plus sur EXIF — Wikipedia</p>
+    </div>
+  </div>
+</section>
+
+<!-- TABLEAU EXIF -->
+<section class="fade-in">
+  <div class="section-label">Exemple concret</div>
+  <h2>Exemple de données EXIF</h2>
+  <div class="divider"></div>
+  <p>Voici les métadonnées typiques d'une photo prise avec un iPhone 14 :</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Balise EXIF</th>
+        <th>Valeur exemple</th>
+        <th>Signification</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Make / Model</td><td>Apple iPhone 14 Pro</td><td>Marque et modèle de l'appareil</td></tr>
+      <tr><td>DateTimeOriginal</td><td>2024:11:15 14:32:07</td><td>Date et heure de la prise de vue</td></tr>
+      <tr><td>ExposureTime</td><td>1/120 s</td><td>Temps d'exposition (vitesse d'obturation)</td></tr>
+      <tr><td>FNumber</td><td>f/1.78</td><td>Ouverture du diaphragme</td></tr>
+      <tr><td>ISOSpeedRatings</td><td>64</td><td>Sensibilité ISO</td></tr>
+      <tr><td>FocalLength</td><td>6.86 mm</td><td>Longueur focale de l'objectif</td></tr>
+      <tr><td>GPSLatitude</td><td>48.8566° N</td><td>Latitude GPS (Paris)</td></tr>
+      <tr><td>GPSLongitude</td><td>2.3522° E</td><td>Longitude GPS</td></tr>
+      <tr><td>Software</td><td>iOS 17.2</td><td>Logiciel de traitement</td></tr>
+      <tr><td>PixelXDimension</td><td>4032 px</td><td>Largeur de l'image en pixels</td></tr>
+    </tbody>
+  </table>
+  <p class="source">Source : pixees.fr — SNT Photographie numérique / Exif.tools</p>
+</section>
+
+<!-- ENJEUX PRIVACITÉ -->
+<section class="fade-in">
+  <div class="section-label">Enjeux</div>
+  <h2>Vie privée & Métadonnées</h2>
+  <div class="divider"></div>
+
+  <div class="grid-2">
+    <div>
+      <h3>Risques liés au GPS</h3>
+      <ol>
+        <li>Une photo publiée avec GPS révèle votre adresse personnelle</li>
+        <li>Les enquêteurs utilisent les EXIF pour localiser des criminels</li>
+        <li>Des journalistes ont été retrouvés via les EXIF de leurs photos</li>
+        <li>Les groupes criminels analysent les EXIF des photos d'enfants</li>
+      </ol>
+
+      <h3 style="margin-top:1.5rem;">Comment se protéger ?</h3>
+      <ul>
+        <li>Désactiver la géolocalisation pour l'appareil photo</li>
+        <li>Supprimer les EXIF avant de partager (outils en ligne)</li>
+        <li>Utiliser des applications comme <a href="https://fr.wikipedia.org/wiki/ExifTool" target="_blank" style="color:var(--green-light)">ExifTool</a></li>
+        <li>Les réseaux sociaux suppriment souvent les EXIF automatiquement</li>
+      </ul>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=700&q=80"
+           alt="Vie privée numérique"
+           style="width:100%;border-radius:14px;border:1px solid rgba(77,206,130,0.2);box-shadow:0 12px 40px rgba(0,0,0,0.4);" />
+      <p class="source">Source : Unsplash — sécurité numérique</p>
+    </div>
+  </div>
+
+  <div class="highlight" style="margin-top:2rem;">
+    🔗 <strong>Lien interne :</strong> Les métadonnées EXIF utilisent les coordonnées GPS pour placer la photo sur une carte.
+    Pour comprendre comment l'image a été capturée, <a href="capteur.html" style="color:var(--green-light)">voir la page Capteur</a>.
+    Pour l'histoire de ces standards, <a href="historique.html" style="color:var(--green-light)">voir l'Historique</a>.
+  </div>
+</section>
+
+<section class="fade-in">
+  <div class="section-label">Outil interactif</div>
+  <h2>Teste toi-même !</h2>
+  <div class="divider"></div>
+  <div class="highlight" style="text-align:center; padding: 2.5rem;">
+    🔍 <strong>Dépose une photo sur Verexif</strong> pour voir toutes ses 
+    métadonnées EXIF en temps réel : date, GPS, appareil...<br><br>
+    <a href="https://www.verexif.com" target="_blank" class="btn btn-primary">
+      Ouvrir Verexif ↗
+    </a>
+  </div>
+</section>
+
+<!-- RÉCAP GÉNÉRAL -->
+<section class="fade-in">
+  <div class="section-label">Bilan</div>
+  <h2>Ce qu'il faut retenir</h2>
+  <div class="divider"></div>
+
+  <div class="cards">
+    <div class="card">
+      <span class="card-icon">📅</span>
+      <h3>Date & Heure</h3>
+      <p>Chaque photo est horodatée à la seconde près — utile en justice et en journalisme.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">📍</span>
+      <h3>GPS</h3>
+      <p>La géolocalisation peut révéler votre domicile, votre trajet quotidien, vos habitudes.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🛡️</span>
+      <h3>Protection</h3>
+      <p>Toujours vérifier et supprimer les EXIF avant de partager des photos sensibles en ligne.</p>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:3rem;">
+    <a href="index.html" class="btn btn-primary">← Retour à l'accueil</a>
+    <a href="https://pixees.fr/informatiquelycee/n_site/snt_photo.html" target="_blank" class="btn btn-outline" style="margin-left:1rem;">Source PixeeS ↗</a>
+  </div>
+</section>
+
+<footer>
+  <p>Mini-site réalisé par <strong>SOUISSI YOUSSEF</strong> · SNT Lycée · 2025 ·
+    <a href="https://pixees.fr/informatiquelycee/n_site/snt_photo.html" target="_blank">Source : PixeeS</a>
+  </p>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
